@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+body.bg-gold {
+    background-color: #000000;
+}
+
+body.bg-blue {
+    background-color: #4a90e2;
+}
+
+body.bg-dark-gray {
+    background-color: #1a1a1a;
+}
+
+body.bg-white {
+    background-color: #6b5344;
+}
+
+body.bg-red {
+    background-color: #cc3333;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    margin-bottom: 60px;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+header ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+header ul li a:hover {
+    color: #888;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 80px;
+    gap: 300px;
+}
+
+.text {
+    flex: 0 0 auto;
+    max-width: 380px;
+}
+
+.text h2 {
+    font-size: 48px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    color: #fff;
+    transition: color 0.3s ease;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.text p {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #fff;
+    max-width: 380px;
+}
+
+.text a {
+    display: inline-block;
+    background-color: #fff;
+    color: #000;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.text a:hover {
+    background-color: #ddd;
+}
+
+.image {
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: center;
+    width: 350px;
+}
+
+.img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    object-fit: contain;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.icons img {
+    width: 80px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    object-fit: contain;
+    border: none;
+}
+
+.icons img:hover {
+    transform: scale(1.15);
+}
